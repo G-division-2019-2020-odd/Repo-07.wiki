@@ -9,4 +9,7 @@
 |teamno|name|rollno|
 |------|----|------|
 |1213-|wesd-|9999--|
+## pertinent info.
+* phase 1
+
 
