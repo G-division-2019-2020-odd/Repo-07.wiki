@@ -63,6 +63,6 @@ Another common use for shrink tubing is electrical shrink tubing. It is often ma
 ![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/center-folded-and.jpg)
 
 # H. Shrink Tape 
-  ## Shrink tape is often used in place of electrical shrink tubing. Users often wrap electrical wires with shrink tape and apply heat to them to shrink and fit wires. Shrink tape is often used to connect multiple wires together.
-Another form of shrink tape is used for Industrial shrink wrap mentioned above. The shrink tape is often used to connect two sheets of industrial shrink wrap or repair holes. 
+  ## Shrink tape is often used in place of electrical shrink tubing. Users often wrap electrical wires with shrink tape and apply heat to them to shrink and fit wires. Shrink tape is often used to connect multiple wires together.Another form of shrink tape is used for Industrial shrink wrap mentioned above. The shrink tape is often used to connect two sheets of industrial shrink wrap or repair holes. 
 
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/shrink%20tape.webp)
