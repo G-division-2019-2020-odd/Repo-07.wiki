@@ -49,6 +49,20 @@
 
 # E. Industrial Shrink wrap
   ## Industrial and Marine shrink wrap is often very thick heat shrink wrap made to wrap large objects. One of the most common uses for industrial shrink wrap is the winterization of boats. Industrial shrink wrap can cover and protect boats and other objects during harsh winter months. Industrial shrink wrap is often made from Polyethylene or Polypropylene. Thicknesses often start at 6 Mils and go up to 20 Mils. Several online companies offer Industrial grade shrink wrap. Here are a couple of companies to check out if interested in industrial shrink wrap: Dr Shrink and Big Shrink.
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/fruits.jpg)
 
+# F. Shrink tubing 
+  ## The main difference between shrink tubing and shrink sleeves is shrink tubing is often on a continuous roll. Shrink sleeves are pre-cut to fit the product being packaged. Shrink tubing is often made from PVC of Polyethylene. Tubing made from PVC is often used for retail packaging longer objects, while polyethylene tubing is often used for packaging cases of liquids and canned products.
+Another common use for shrink tubing is electrical shrink tubing. It is often made from a seamless, very thick polyolefin. Electrical shrink tubing is not commonly used in packaging so we will not go into much detail. Some great sources for electrical shrink tubing are Grainger and more locally Autozone.
 
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/shrink-wrap-tubing.jpg)
+
+# G. Single Wound Shrink Wrap
+  ## Single wound shrink wrap is an industry term that means a lay flat shrink wrap. It is simply wound onto the roll flat instead of centerfold. Single wound PVC and Polyolefin shrink wrap are very difficult to find these days. Most packaging machines are made for centerfold PVC or Polyolefin shrink wrap. One of the most common single wound shrink wraps is a Polyethylene single wound shrink wrap. Single wound polyethylene rolls are very commonly used with high-speed shrink bundlers for packaging water and a variety of other liquids.
+
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/center-folded-and.jpg)
+
+# H. Shrink Tape 
+  ## Shrink tape is often used in place of electrical shrink tubing. Users often wrap electrical wires with shrink tape and apply heat to them to shrink and fit wires. Shrink tape is often used to connect multiple wires together.
+Another form of shrink tape is used for Industrial shrink wrap mentioned above. The shrink tape is often used to connect two sheets of industrial shrink wrap or repair holes. 
 
