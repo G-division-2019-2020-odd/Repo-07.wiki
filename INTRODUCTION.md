@@ -37,5 +37,18 @@
 
 ## B. Shrink Sleeves
    ## Another very common type of shrink wrap for retail packaging. Shrink sleeves are often printed on and placed over bottles to brand products. Shrink sleeves often have a lower maximum shrink rate to keep from distorting printing. Preparing plates and design mockups can often be extensive as well as meeting required product minimums. 
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/heat-shrink-sleeve.jpg)
+
+# C. Shrink Banding
+  ## Shrink banding is another form of tubing or sleeve except much smaller. Most people are familiar with shrink banding as a safety seal wrapped around over-the-counter medicines and toiletries. Shrink banding is often made from a PVC shrink wrap and requires a low shrink temperature. Shrink banding often comes with easy-to-open perforations. Most shrink banding is custom made to fit the specific bottle being packaged, but some companies do stock a lot of different banding sizes.
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/shrink%20band.jpg)
+
+# D. Shrink Bags 
+   ## Shrink bags are very easy to describe. They have three enclosed sides and one open side. Users insert a product inside the bag, seal the open end and apply heat. Shrink bags are most commonly available in PVC, but we offer PVC and food grade polyolefin shrink bags.
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/shrink%20bag.jpg)
+
+# E. Industrial Shrink wrap
+  ## Industrial and Marine shrink wrap is often very thick heat shrink wrap made to wrap large objects. One of the most common uses for industrial shrink wrap is the winterization of boats. Industrial shrink wrap can cover and protect boats and other objects during harsh winter months. Industrial shrink wrap is often made from Polyethylene or Polypropylene. Thicknesses often start at 6 Mils and go up to 20 Mils. Several online companies offer Industrial grade shrink wrap. Here are a couple of companies to check out if interested in industrial shrink wrap: Dr Shrink and Big Shrink.
+
 
 
