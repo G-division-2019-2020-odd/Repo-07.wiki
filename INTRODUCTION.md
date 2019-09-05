@@ -29,8 +29,13 @@
 
 
 # 1.2 TYPES OF PLASTIC WRAPPING 
-## A. Centrefold shrink wrap
+## A. Centrefold Shrink Wrap
    ## One of the most common types of shrink wrap for retail packaging. Centerfold shrink wrap is folded in half length-ways and placed on a roll. This allows users to slide the product being wrapped between the film, seal the open ends, and then apply heat. Centerfold shrink wrap is most commonly made from PVC and Polyolefin. Some suppliers do offer a Polyethylene centerfold shrink film.
 
+
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/C_Fold_2.webp)
+
+## B. Shrink Sleeves
+   ## Another very common type of shrink wrap for retail packaging. Shrink sleeves are often printed on and placed over bottles to brand products. Shrink sleeves often have a lower maximum shrink rate to keep from distorting printing. Preparing plates and design mockups can often be extensive as well as meeting required product minimums. 
 
 
