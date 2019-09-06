@@ -75,6 +75,6 @@ Another common use for shrink tubing is electrical shrink tubing. It is often ma
  | GOALS | AUTOMATIC | COST EFFICIENT | USER FRIENDLY| PORTABLE | SCORE|
  |-----|---------|------------|------------|--------|-----|
 |AUTOMATIC |1|0|0|0|1|
-|COST EFFICIENT|1|1|1|1|3|
-|USER FRIENDLY|1|0|1|1|2|
-|PORTABLE|1|0|1|1|2|
+|COST EFFICIENT|1|1|1|1|4|
+|USER FRIENDLY|1|0|1|1|3|
+|PORTABLE|1|0|1|1|3|
