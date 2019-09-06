@@ -1,7 +1,7 @@
 |QUESTIONS SUCH AS|ANSWERS|OBJECTIVE|FUNCTION|CONSTRAINT|
 |---------------|-------|---------|--------|-----------|
-|Q1 Do you need a printed film or a transparent film ?|Transparent fil |*|
-|Q2 Type of material the product will be packaged in ?|Cardboard will be used as an outer cover for the products|*|
+|Q1 Do you need a printed film or a transparent film ?|Transparent film|*|
+|Q2 What Type of material the product will be packaged in ?|Cardboard will be used as an outer cover for the products|*|
 |Q3 Approximate dimensions of the packaged product?|The dimensions will be 2/2 feet| ||*|
 |Q4 Do you require the machine to be user-friendly?|YES|*|*|
 |Q5 Total no. of packages in a single cycle?|There will be a total of four packages in a single cycle||*|||
