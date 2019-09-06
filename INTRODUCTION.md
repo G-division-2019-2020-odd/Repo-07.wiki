@@ -74,3 +74,7 @@ Another common use for shrink tubing is electrical shrink tubing. It is often ma
 # 1.4 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES ( PCC CHART )
  | GOALS | AUTOMATIC | COST EFFICIENT | USER FRIENDLY| PORTABLE | SCORE|
  |-----|---------|------------|------------|--------|-----|
+|AUTOMATIC |*|0||0|0|0|
+|COST EFFICIENT|1|*|1|1|3|
+|USER FRIENDLY|1|0|*|1|2|
+|PORTABLE|1|0|1|*|2|
