@@ -10,7 +10,7 @@
 |Q5 Total no. of packages in a single cycle?|There will be a total of four packages in a single cycle||*|||
 |Q6 Do you want the machine to keep a headcount of total no. of products packaged?|Yes, the machine should definitely should have this feature||*|
 |Q7 Does the machine require any power backup?|The machine should have power backup||*|
-|Q8 What is your budget for the machine?| My budget for the machine is Rs 7000|||*|
+|Q8 What is your budget for the machine?| My budget for the machine is Rs 2000|||*|
 
 
 
