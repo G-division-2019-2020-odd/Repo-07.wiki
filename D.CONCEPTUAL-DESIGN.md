@@ -8,3 +8,11 @@
 
 ## BLACK BOX MODEL
 ![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/BLACK%20BOX%20(2).png)
+
+#List of functions 
+|Functions|
+|---------|
+|1. Display on|
+|2. Rotating of the syrup bottles|
+|3. Wrapping of syrup bottles|
+|4. Termination of the process|
