@@ -16,3 +16,4 @@
 |2. Rotating of the syrup bottles|
 |3. Wrapping of syrup bottles|
 |4. Termination of the process|
+
