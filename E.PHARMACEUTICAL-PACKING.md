@@ -6,8 +6,8 @@ Packaging can be defined as an economical means of providing presentation, prote
 |material|type|example of use|
 |--------|----|--------------|
 |glass|primary|metric medical bottle,ampoule,vial|
-![plastic pharma packaging](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/download.jpg)
 |plastic|primary|Ampoule, vial, infusion fluid container, dropper bottle|
 |plastic|secondary|wrapper to contain primary pack|
 |cardboard|secondary|box to contain primary pack|
 |paper|secondary|labels, patient information leaflet|
+![plastic pharma packaging](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/download.jpg)
