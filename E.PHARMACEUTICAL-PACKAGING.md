@@ -11,4 +11,4 @@ Packaging can be defined as an economical means of providing presentation, prote
 |cardboard|secondary|box to contain primary pack|
 |paper|secondary|labels, patient information leaflet|
 
-![plastic pharma packaging](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/download.jpg)
+![plastic pharma packaging](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/download.jpg)![glass pharma packaging](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/Annotation%202019-09-15%20223720.png)
