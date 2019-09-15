@@ -9,7 +9,7 @@
 ## BLACK BOX MODEL
 ![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/BLACK%20BOX%20(2).png)
 
-#2.3 List of functions 
+# 2.3 List of functions 
 |Functions|
 |---------|
 |Display on|
