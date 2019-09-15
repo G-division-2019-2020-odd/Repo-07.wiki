@@ -4,3 +4,8 @@ Packaging can be defined as an economical means of providing presentation, prote
 # Types of primary and secondary packaging material:
 |material|type|example of use|
 |--------|----|--------------|
+|glass|primary|metric medical bottle,ampoule,vial|
+|plastic|primary|Ampoule, vial, infusion fluid container, dropper bottle|
+|plastic|secondary|wrapper to contain primary pack|
+|cardboard|secondary|box to contain primary pack|
+|paper|secondary|labels, patient information leaflet|
