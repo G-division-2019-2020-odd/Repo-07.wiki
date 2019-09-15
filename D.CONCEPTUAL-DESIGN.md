@@ -12,7 +12,7 @@
 # 2.3 List of functions 
 |Functions|
 |---------|
-|Display on|
-|Rotating of the syrup bottles|
-|Wrapping of syrup bottles|
-|Termination of the process|
+|1. Display on|
+|2. Rotating of the syrup bottles|
+|3. Wrapping of syrup bottles|
+|4. Termination of the process|
