@@ -17,3 +17,8 @@
 |3. Wrapping of syrup bottles|
 |4. Termination of the process|
 
+# 2.3.1 FUNCTION TREE 
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/FUNCTION%20TREE.png)
+
+# 2.3.2 GLASS BOX
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/GLASS%20BOX.png)
