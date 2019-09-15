@@ -7,4 +7,4 @@
 |Display to start the process(Data)|Display showing termination of the process|
 
 ## BLACK BOX MODEL
-![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/BLACK%20BOX%20(2)
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/BLACK%20BOX%20(2).png)
