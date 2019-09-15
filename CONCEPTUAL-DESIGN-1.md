@@ -1,1 +1,7 @@
-Q
+# 2.2 LIST OF INPUTS AND OUTPUTS
+|INPUT|OUTPUT|
+|-----|------|
+|Plastic film(material)|Plastic remain after wrapping|
+|Syrup bottles|Plastic wrapped syrup bottle |
+|Battery supply(electricity)|Sound of the machine|
+|Display to start the process(Data)|Display showing termination of the process|
