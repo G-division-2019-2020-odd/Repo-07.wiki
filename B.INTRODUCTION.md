@@ -71,10 +71,3 @@ Another common use for shrink tubing is electrical shrink tubing. It is often ma
 # 1.3 PROBLEM DEFINITION 
 ## Designing a plastic wrapping machine for the customers which should be easy and compact to use . The machine roughly costing nearly to RS.2000. 
 
-# 1.4 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES ( PCC CHART )
- | GOALS | AUTOMATIC | COST EFFICIENT | USER FRIENDLY| PORTABLE | SCORE|
- |-----|---------|------------|------------|--------|-----|
-|AUTOMATIC |1|0|0|0|1|
-|COST EFFICIENT|1|1|1|1|4|
-|USER FRIENDLY|1|0|1|1|3|
-|PORTABLE|1|0|1|1|3|
