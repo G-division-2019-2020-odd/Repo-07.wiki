@@ -7,8 +7,7 @@
 |Display to start the process(Data)|Display showing termination of the process|
 
 ## BLACK BOX MODEL
-![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/BLACK%20BOX%20(2).png)
-
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/BLACK%20.png)
 # 2.3 List of functions 
 |Functions|
 |---------|
@@ -18,10 +17,11 @@
 |4. Termination of the process|
 
 # 2.3.1 FUNCTION TREE 
-![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/FUNCTION%20TREE.png)
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/UPDATED%20FUNCTION.png)
+
 
 # 2.3.2 GLASS BOX
-![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/GLASS%20BOX.png)
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/UPDATED%20GLASS.png)
 
 # 2.3.3 MORPHOLOGICAL CHART
 |FUNCTIONS|MEAN1|MEAN2|MEAN3|MEAN4|
