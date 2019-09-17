@@ -68,6 +68,5 @@ Another common use for shrink tubing is electrical shrink tubing. It is often ma
 ![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/shrink%20tape.webp)
 
 
-# 1.3 PROBLEM DEFINITION 
-## Designing a plastic wrapping machine for the customers which should be easy and compact to use . The machine roughly costing nearly to RS.2000. 
+
 
