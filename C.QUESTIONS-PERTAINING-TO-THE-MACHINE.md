@@ -12,6 +12,11 @@
 |Q7 Does the machine require any power backup?|The machine should have power backup||*|
 |Q8 What is your budget for the machine?| My budget for the machine is Rs 2000|||*|
 
+|LITERATURE SURVEY|OBSERVATION|
+|----------------|-----------|
+|![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/1.jpg)|DIFFICULT TO DO AND NOT COST EFFICIENT|
+|![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/2..jpg)|ITS NOT FEASIBLE SOLUTION AND NOT USER FRIENDLY|
+
 
 
 
