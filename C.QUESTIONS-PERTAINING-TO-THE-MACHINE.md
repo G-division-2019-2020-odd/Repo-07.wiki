@@ -17,7 +17,13 @@
 |![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/1.jpg)|DIFFICULT TO DO AND NOT COST EFFICIENT|
 |![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/2..jpg)|ITS NOT FEASIBLE SOLUTION AND NOT USER FRIENDLY|
 
-
+# PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES ( PCC CHART )
+ | GOALS | AUTOMATIC | COST EFFICIENT | USER FRIENDLY| PORTABLE | SCORE|
+ |-----|---------|------------|------------|--------|-----|
+|AUTOMATIC |1|0|0|0|1|
+|COST EFFICIENT|1|1|1|1|4|
+|USER FRIENDLY|1|0|1|1|3|
+|PORTABLE|1|0|1|1|3|
 
 
 
