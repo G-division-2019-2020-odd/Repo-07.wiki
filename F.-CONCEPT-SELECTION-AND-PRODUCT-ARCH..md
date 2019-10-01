@@ -7,15 +7,15 @@
 |PORTABILITY|7|
 
 # PUGH CHART
-|OBJECTIVES|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
-|----------|-------|-------|-------|-------|
-|SAFETY|++|DATUM|+|+|
-|USER FRIENDLY|+|DATUM|+|+|
-|ECONOMY|--|DATUM|-|0|
-|PORTABLE|-|DATUM|-|+|
-|+SCORE|29|0|19|19|
-|-SCORE|23|0|15|7|
-|TOTAL|06|0|4|12|
+|OBJECTIVES|DESIGN 1|DESIGN 2|DESIGN 3|
+|----------|-------|-------|-------|
+|SAFETY|++|DATUM|+|
+|USER FRIENDLY|+|DATUM|+|
+|ECONOMY|--|DATUM|-|
+|PORTABLE|-|DATUM|-|
+|+SCORE|29|0|19|
+|-SCORE|23|0|15|
+|TOTAL|06|0|4|
 
 # JUSTIFICATION OF PUGH CHART
 |DESIGN IDEA NO.|OBJECTIVES|GIVEN SCORE|JUSTIFICATION|
@@ -24,3 +24,7 @@
 ||USER FRIENDLY|+|easy to operate irrespective of user's knowledge|
 ||ECONOMY|--|due to the presence of some sensors cost comes beyond the budget of the user|
 ||PORTABLE|-|due to the size|
+|3|SAFETY|+|because of material i.e.,wood used in the system|
+||USER FRIENDLY|+|easy to use because display shows the required instructions to operate the machine|
+||ECONOMY|-|many materials are used in this system|
+||PORTABLE|-|machine is huge as it is inclined vertically to the ground|
