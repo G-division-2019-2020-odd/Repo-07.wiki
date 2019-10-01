@@ -10,6 +10,6 @@
 |OBJECTIVES|DESIGN 1|DESIGN 2|DESIGN 3|DESIGN 4|
 |----------|-------|-------|-------|-------|
 |SAFETY|++|DATUM|+|+|
-|ECONOMY|--|DATUM|-|0|
 |USER FRIENDLY|+|DATUM|+|+|
+|ECONOMY|--|DATUM|-|0|
 |PORTABILITY|-|DATUM|-|+|
