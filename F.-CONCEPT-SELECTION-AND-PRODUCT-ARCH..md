@@ -23,4 +23,4 @@
 |1|SAFETY|++|as it is a closed system there are less chances for accidents to take place|
 ||USER FRIENDLY|+|easy to operate irrespective of user's knowledge|
 ||ECONOMY|--|due to the presence of some sensors cost comes beyond the budget of the user|
-|PORTABLE|-|due to the size|
+||PORTABLE|-|due to the size|
