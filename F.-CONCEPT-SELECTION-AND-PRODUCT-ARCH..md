@@ -28,3 +28,9 @@
 ||USER FRIENDLY|+|easy to use because display shows the required instructions to operate the machine|
 ||ECONOMY|-|many materials are used in this system|
 ||PORTABLE|-|machine is huge as it is inclined vertically to the ground|
+
+# IDENTIFIED LIST OF SUBSYSTEMS
+## 1. Power Unit
+## 2. Indication Unit 
+## 3. Rotating Unit
+## 4. Wrapping Unit
