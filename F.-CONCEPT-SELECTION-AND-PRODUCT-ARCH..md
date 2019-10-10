@@ -34,3 +34,6 @@
 ## 2. Indication Unit 
 ## 3. Rotating Unit
 ## 4. Wrapping Unit
+
+# CLUSTERING OF SUBSYSTEMS
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/CLUSTERING.png)
