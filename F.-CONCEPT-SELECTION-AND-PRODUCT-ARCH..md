@@ -37,3 +37,33 @@
 
 # CLUSTERING OF SUBSYSTEMS
 ![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/CLUSTERING.png)
+
+# INERACTIONS BETWEEN SUBSYSTEMS
+## 1.Power unit
+|Interactions|Power unit|Indication unit|Rotating unit|Wrapping unit|
+|------------|---------|--------------|------------|------------|
+|Material|No|Yes|Yes|Yes|
+|Energy|Yes|No|No|No|
+|Data|No|Yes|No|No|
+|Spatial arrangement|No|No|Yes|Yes|
+ ## 2. Indication unit
+|Interactions|Power unit|Indication unit|Rotating unit|Wrapping unit|
+|------------|---------|--------------|------------|------------|
+|Material|No|No|No|No|
+|Energy|Yes|Yes|No|Yes|
+|Data|No|Yes|Yes|No|
+|Spatial arrangement|No|No|Yes|Yes|
+## 3.Rotating unit
+|Interactions|Power unit|Indication unit|Rotating unit|Wrapping unit|
+|------------|---------|--------------|------------|------------|
+|Material|No|Yes|Yes|No|
+|Energy|Yes|No|Yes|Yes|
+|Data|No|Yes|No|No|
+|Spatial arrangement|Yes|No|Yes|Yes|
+## 4.Spatial arrangement
+|Interactions|Power unit|Indication unit|Rotating unit|Wrapping unit|
+|------------|---------|--------------|------------|------------|
+|Material|Yes|No|Yes|Yes|
+|Energy|No|Yes|Yes|Yes|
+|Data|No|Yes|No|No|
+|Spatial arrangement|No|No|Yes|Yes|
