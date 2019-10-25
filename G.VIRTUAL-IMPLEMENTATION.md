@@ -11,3 +11,8 @@
 ## STEP10:    BOTH THE DC MOTORS STOP THE MOVEMENT, GO TO STEP11
 ## STEP11:   THE MACHINING PROCESS STOPS 
 ## STEP12:    STOP
+
+# 3D-DIAGRAM
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/3d%20plastic.png)
+
+# CIRCUIT
