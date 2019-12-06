@@ -11,6 +11,7 @@
 ## All four pulleys are joined at all four corners. A DC Motor is fixed to one of the corner pulleys.
 ## The center pulley is co-axially aligned to all the four pulleys and the rotation of the center pulley is mainly dependent on the rotation of the other pulleys.
 
+
 # D. PROGRAM
 ![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/1.png)
 ![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/2.0.png)
@@ -21,3 +22,6 @@
 
 # F. FUNCTIONALITY TEST REPORT
 ## All four pulleys and the center Main pulley are working co-cordially giving support to the center pulley with the neat alignment and are functioning properly as closer to expected results
+
+# G. FLOWCHART OF ROTATING UNIT
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/rotating%20unit.png)
