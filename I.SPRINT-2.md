@@ -12,3 +12,4 @@
 ## The center pulley is co-axially aligned to all the four pulleys and the rotation of the center pulley is mainly dependent on the rotation of the other pulleys.
 
 # D. PROGRAM
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/1.png)
