@@ -18,8 +18,8 @@
 ![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/3..png)
 
 # E. BUILT SUB SYSTEM IMAGE
-![](https://raw.githubusercontent.com/G-division-2019-2020-odd/Repo-07/master/WhatsApp%20Image%202019-12-06%20at%2011.20.30%20AM.jpeg)
-
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/90.jpeg)
+![](https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/91.jpeg)
 # F. FUNCTIONALITY TEST REPORT
 ## All four pulleys and the center Main pulley are working co-cordially giving support to the center pulley with the neat alignment and are functioning properly as closer to expected results
 
