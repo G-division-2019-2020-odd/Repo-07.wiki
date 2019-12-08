@@ -36,6 +36,7 @@
 
 # MOTOR SIZING AND BATTERY SIZING
 
+## given:mass is taken as 0.2kg per pulley,g=9.8 ms^2,diameter is 4.5 m.
 ## F=m*g
 ## =0.2*9.8
 ## =1.962kgm\s^(2)
@@ -47,5 +48,13 @@
 ## =4.415 Nm^2
 
 # 3d part-models(.ipt files)
+
+## This link redirects to a zip folder of all the parts including the assembly
+https://github.com/G-division-2019-2020-odd/Repo-07/blob/master/plastic%20wrapping.zip
+
+# Video
+
+## This link redirects to YouTube
+https://www.youtube.com/watch?v=CK7Nakb-9F8
 
 
