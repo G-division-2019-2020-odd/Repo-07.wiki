@@ -2,7 +2,7 @@
  |OBJECTIVES|WEIGHTAGES|
 |----------|----------|
 |SAFETY|10|
-|USER FRIENDLY|9|
+| USER-FRIENDLY |9|
 |ECONOMY|8|
 |PORTABILITY|7|
 
@@ -10,7 +10,7 @@
 |OBJECTIVES|DESIGN 1|DESIGN 2|DESIGN 3|
 |----------|-------|-------|-------|
 |SAFETY|++|DATUM|+|
-|USER FRIENDLY|+|DATUM|+|
+| USER-FRIENDLY |+|DATUM|+|
 |ECONOMY|--|DATUM|-|
 |PORTABLE|-|DATUM|-|
 |+SCORE|29|0|19|
@@ -20,18 +20,18 @@
 # JUSTIFICATION OF PUGH CHART
 |DESIGN IDEA NO.|OBJECTIVES|GIVEN SCORE|JUSTIFICATION|
 |-------------|----------|----------|-------------|
-|1|SAFETY|++|as it is a closed system there are less chances for accidents to take place|
-||USER FRIENDLY|+|easy to operate irrespective of user's knowledge|
+|1|SAFETY|++|as it is a closed system there are fewer chances for accidents to take place|
+|| USER-FRIENDLY |+|easy to operate irrespective of user's knowledge|
 ||ECONOMY|--|due to the presence of some sensors cost comes beyond the budget of the user|
 ||PORTABLE|-|due to the size|
-|3|SAFETY|+|because of material i.e.,wood used in the system|
-||USER FRIENDLY|+|easy to use because display shows the required instructions to operate the machine|
+|3|SAFETY|+|because of material i.e.,  the wood used in the system|
+|| USER-FRIENDLY |+|easy to use because display shows the required instructions to operate the machine|
 ||ECONOMY|-|many materials are used in this system|
 ||PORTABLE|-|machine is huge as it is inclined vertically to the ground|
 
 # IDENTIFIED LIST OF SUBSYSTEMS
 ## 1. Power Unit
-## 2. Indication Unit 
+## 2. Indication Unit: Blinking led on Bluetooth module indicates the on and off condition of the machine
 ## 3. Rotating Unit
 ## 4. Wrapping Unit
 
